@@ -4,7 +4,7 @@ Este repositório reúne certificados de participação, reconhecimento e forma�
 
 ## 1. Aplicações do Arduino na Agricultura: Coleta e Análise de Dados
 
-![Certificado SBPC Jovem 2025 — Aplicações do Arduino na Agricultura](imagens/sbpc-arduino-agricultura.webp)
+![Certificado SBPC Jovem 2025 — Aplicações do Arduino na Agricultura](certificados.1.jpg)
 
 Trabalho apresentado na Feira de Ciências da **32ª SBPC Jovem**, durante a **77ª Reunião Anual da Sociedade Brasileira para o Progresso da Ciência (SBPC)**, realizada em Recife–PE, de 14 a 19 de julho de 2025.
 
@@ -12,7 +12,7 @@ O projeto, intitulado **“Aplicações do Arduino na Agricultura: Coleta e aná
 
 ## 2. Menção Honrosa — I Olimpíada Científica do Sertão do Moxotó Ipanema (OCSMI 2024)
 
-![Certificado de Menção Honrosa — OCSMI 2024](certificados/2.jpeg)
+![Certificado de Menção Honrosa — OCSMI 2024](certificados/2.jpg)
 
 Reconhecimento concedido pelo **Circuito Regional de Popularização da Ciência do Sertão do Moxotó** e pela **Gerência Regional de Educação do Sertão do Moxotó Ipanema**, pelo desempenho na **I Olimpíada Científica do Sertão do Moxotó Ipanema (OCSMI 2024)**.
 
