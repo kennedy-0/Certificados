@@ -12,7 +12,7 @@ O projeto, intitulado **“Aplicações do Arduino na Agricultura: Coleta e aná
 
 ## 2. Menção Honrosa — I Olimpíada Científica do Sertão do Moxotó Ipanema (OCSMI 2024)
 
-![Certificado de Menção Honrosa — OCSMI 2024](imagens/mencao-honrosa-ocsmi-2024.webp)
+![Certificado de Menção Honrosa — OCSMI 2024](certificados/2.jpeg)
 
 Reconhecimento concedido pelo **Circuito Regional de Popularização da Ciência do Sertão do Moxotó** e pela **Gerência Regional de Educação do Sertão do Moxotó Ipanema**, pelo desempenho na **I Olimpíada Científica do Sertão do Moxotó Ipanema (OCSMI 2024)**.
 
